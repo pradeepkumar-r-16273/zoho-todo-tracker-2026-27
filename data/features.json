@@ -2828,7 +2828,7 @@
    "design": "In Progress",
    "html": null,
    "server": "Done",
-   "client": "In Pipeline",
+   "client": "In Progress",
    "testing": null,
    "mobile": null,
    "attachments": [],
@@ -2871,10 +2871,18 @@
      "field": "Priority",
      "from": "P2 - Medium",
      "to": "P1 - High"
+    },
+    {
+     "at": "2026-12-01T11:16:06.741Z",
+     "by": "Pradeep Kumar",
+     "action": "edit",
+     "field": "Client",
+     "from": "In Pipeline",
+     "to": "In Progress"
     }
    ],
    "createdAt": "2026-11-13T09:00:00+05:30",
-   "updatedAt": "2026-11-26T05:43:02.004Z",
+   "updatedAt": "2026-12-01T11:16:06.741Z",
    "updatedBy": "Pradeep Kumar",
    "cf_matrix_quadrant": "Fill-ins",
    "cf_segment": "Capture and views"
