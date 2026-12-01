@@ -4507,7 +4507,7 @@
    "analysis": "Done",
    "design": "In Progress",
    "html": null,
-   "server": "In Pipeline",
+   "server": "In Progress",
    "client": null,
    "testing": null,
    "mobile": null,
@@ -4543,10 +4543,18 @@
      "field": "Milestone",
      "from": "M293",
      "to": "M293, M298"
+    },
+    {
+     "at": "2026-12-01T10:41:24.976Z",
+     "by": "Pradeep Kumar",
+     "action": "edit",
+     "field": "Server",
+     "from": "In Pipeline",
+     "to": "In Progress"
     }
    ],
    "createdAt": "2026-11-13T09:00:00+05:30",
-   "updatedAt": "2026-12-01T10:40:27.080Z",
+   "updatedAt": "2026-12-01T10:41:24.976Z",
    "updatedBy": "Pradeep Kumar",
    "cf_matrix_quadrant": "Big bets",
    "cf_segment": "Capture and views"
