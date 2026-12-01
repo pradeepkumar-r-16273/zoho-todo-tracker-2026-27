@@ -2641,7 +2641,9 @@
     "M289",
     "M290"
    ],
-   "releasedTo": [],
+   "releasedTo": [
+    "Task Team"
+   ],
    "startDate": null,
    "targetDate": null,
    "notes": "Workflow / Blueprint analysis completed. Server framework in progress (287/288); workflow issues M289 (completed in M290). Client in progress. Design: mail component.",
@@ -2694,10 +2696,18 @@
      "field": "Segment",
      "from": "(empty)",
      "to": "Automation"
+    },
+    {
+     "at": "2026-12-01T11:12:31.729Z",
+     "by": "Pradeep Kumar",
+     "action": "edit",
+     "field": "Released To (DC)",
+     "from": "(empty)",
+     "to": "Task Team"
     }
    ],
    "createdAt": "2026-11-13T09:00:00+05:30",
-   "updatedAt": "2026-11-24T11:48:26.435Z",
+   "updatedAt": "2026-12-01T11:12:31.729Z",
    "updatedBy": "Pradeep Kumar",
    "cf_matrix_quadrant": "Big bets",
    "cf_segment": "Automation"
