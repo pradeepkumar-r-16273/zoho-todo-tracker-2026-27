@@ -2188,7 +2188,7 @@
    "analysis": "Done",
    "design": "In Progress",
    "html": null,
-   "server": "Done",
+   "server": "In Progress",
    "client": "Not Started",
    "testing": null,
    "mobile": null,
@@ -2312,10 +2312,18 @@
      "field": "Milestone",
      "from": "M295",
      "to": "M295, M298"
+    },
+    {
+     "at": "2026-12-01T10:19:21.436Z",
+     "by": "Pradeep Kumar",
+     "action": "edit",
+     "field": "Server",
+     "from": "Done",
+     "to": "In Progress"
     }
    ],
    "createdAt": "2026-11-13T09:00:00+05:30",
-   "updatedAt": "2026-12-01T10:19:04.753Z",
+   "updatedAt": "2026-12-01T10:19:21.436Z",
    "updatedBy": "Pradeep Kumar",
    "cf_matrix_quadrant": "Ship now",
    "cf_segment": "Capture and views"
