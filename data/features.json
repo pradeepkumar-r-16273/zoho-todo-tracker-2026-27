@@ -264,6 +264,10 @@
     {
      "name": "M295",
      "color": "purple"
+    },
+    {
+     "name": "298",
+     "color": "blue"
     }
    ],
    "core": true
@@ -2155,7 +2159,8 @@
    ],
    "clientOwner": [],
    "milestone": [
-    "M295"
+    "M295",
+    "298"
    ],
    "releasedTo": [],
    "startDate": null,
@@ -2279,10 +2284,18 @@
      "field": "Milestone",
      "from": "M295, M289",
      "to": "M295"
+    },
+    {
+     "at": "2026-12-01T10:18:50.903Z",
+     "by": "Pradeep Kumar",
+     "action": "edit",
+     "field": "Milestone",
+     "from": "M295",
+     "to": "M295, 298"
     }
    ],
    "createdAt": "2026-11-13T09:00:00+05:30",
-   "updatedAt": "2026-12-01T10:18:45.720Z",
+   "updatedAt": "2026-12-01T10:18:50.903Z",
    "updatedBy": "Pradeep Kumar",
    "cf_matrix_quadrant": "Ship now",
    "cf_segment": "Capture and views"
