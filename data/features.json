@@ -4495,7 +4495,8 @@
    "dev": [],
    "clientOwner": [],
    "milestone": [
-    "M293"
+    "M293",
+    "M298"
    ],
    "releasedTo": [],
    "startDate": null,
@@ -4534,10 +4535,18 @@
      "field": "Segment",
      "from": "(empty)",
      "to": "Capture and views"
+    },
+    {
+     "at": "2026-12-01T10:40:27.080Z",
+     "by": "Pradeep Kumar",
+     "action": "edit",
+     "field": "Milestone",
+     "from": "M293",
+     "to": "M293, M298"
     }
    ],
    "createdAt": "2026-11-13T09:00:00+05:30",
-   "updatedAt": "2026-11-24T11:48:26.435Z",
+   "updatedAt": "2026-12-01T10:40:27.080Z",
    "updatedBy": "Pradeep Kumar",
    "cf_matrix_quadrant": "Big bets",
    "cf_segment": "Capture and views"
