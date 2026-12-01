@@ -2247,10 +2247,42 @@
      "field": "Server",
      "from": "In Progress",
      "to": "Done"
+    },
+    {
+     "at": "2026-12-01T10:18:43.254Z",
+     "by": "Pradeep Kumar",
+     "action": "edit",
+     "field": "Milestone",
+     "from": "M295",
+     "to": "M295, M288"
+    },
+    {
+     "at": "2026-12-01T10:18:44.741Z",
+     "by": "Pradeep Kumar",
+     "action": "edit",
+     "field": "Milestone",
+     "from": "M295, M288",
+     "to": "M295, M288, M289"
+    },
+    {
+     "at": "2026-12-01T10:18:45.309Z",
+     "by": "Pradeep Kumar",
+     "action": "edit",
+     "field": "Milestone",
+     "from": "M295, M288, M289",
+     "to": "M295, M289"
+    },
+    {
+     "at": "2026-12-01T10:18:45.720Z",
+     "by": "Pradeep Kumar",
+     "action": "edit",
+     "field": "Milestone",
+     "from": "M295, M289",
+     "to": "M295"
     }
    ],
    "createdAt": "2026-11-13T09:00:00+05:30",
-   "updatedAt": "2026-11-27T07:05:23.010Z",
+   "updatedAt": "2026-12-01T10:18:45.720Z",
    "updatedBy": "Pradeep Kumar",
    "cf_matrix_quadrant": "Ship now",
    "cf_segment": "Capture and views"
