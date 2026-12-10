@@ -7079,7 +7079,7 @@
    "name": "Drag & Drop Tasks to Calendar",
    "module": "Integrations",
    "phase": "Ideas / Backlog",
-   "status": "Testing",
+   "status": "On Hold",
    "priority": "P2 - Medium",
    "source": "Support Ticket",
    "pm": [
@@ -7229,10 +7229,18 @@
      "field": "Segment",
      "from": "(empty)",
      "to": "Calendar"
+    },
+    {
+     "at": "2026-12-10T07:31:36.437Z",
+     "by": "Pradeep Kumar",
+     "action": "edit",
+     "field": "Status",
+     "from": "Testing",
+     "to": "On Hold"
     }
    ],
    "createdAt": "2026-11-13T09:00:00+05:30",
-   "updatedAt": "2026-11-24T11:48:26.435Z",
+   "updatedAt": "2026-12-10T07:31:36.437Z",
    "updatedBy": "Pradeep Kumar",
    "cf_matrix_quadrant": "Ship now",
    "cf_segment": "Calendar"
