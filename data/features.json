@@ -5602,7 +5602,7 @@
    "design": null,
    "html": null,
    "server": null,
-   "client": "In Progress",
+   "client": "Done",
    "testing": null,
    "mobile": null,
    "attachments": [],
@@ -5645,10 +5645,18 @@
      "field": "Segment",
      "from": "(empty)",
      "to": "Capture and views"
+    },
+    {
+     "at": "2026-12-10T07:37:57.184Z",
+     "by": "Pradeep Kumar",
+     "action": "edit",
+     "field": "Client",
+     "from": "In Progress",
+     "to": "Done"
     }
    ],
    "createdAt": "2026-11-13T09:00:00+05:30",
-   "updatedAt": "2026-11-24T11:48:26.435Z",
+   "updatedAt": "2026-12-10T07:37:57.184Z",
    "updatedBy": "Pradeep Kumar",
    "cf_matrix_quadrant": "Fill-ins",
    "cf_segment": "Capture and views"
