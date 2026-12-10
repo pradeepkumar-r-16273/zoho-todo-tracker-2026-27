@@ -5523,11 +5523,11 @@
    "notes": "",
    "sourceNote": "Pradeep work items - Oct 2026 update (27 Oct 2026)",
    "subitems": [],
-   "analysis": "Done",
-   "design": "Done",
+   "analysis": null,
+   "design": null,
    "html": null,
-   "server": "Done",
-   "client": "Done",
+   "server": null,
+   "client": null,
    "testing": null,
    "mobile": "In Progress",
    "attachments": [],
@@ -5610,10 +5610,42 @@
      "field": "Client",
      "from": "(empty)",
      "to": "Done"
+    },
+    {
+     "at": "2026-12-10T07:38:51.649Z",
+     "by": "Pradeep Kumar",
+     "action": "edit",
+     "field": "Client",
+     "from": "Done",
+     "to": "(empty)"
+    },
+    {
+     "at": "2026-12-10T07:38:52.912Z",
+     "by": "Pradeep Kumar",
+     "action": "edit",
+     "field": "Server",
+     "from": "Done",
+     "to": "(empty)"
+    },
+    {
+     "at": "2026-12-10T07:38:53.418Z",
+     "by": "Pradeep Kumar",
+     "action": "edit",
+     "field": "Design",
+     "from": "Done",
+     "to": "(empty)"
+    },
+    {
+     "at": "2026-12-10T07:38:53.909Z",
+     "by": "Pradeep Kumar",
+     "action": "edit",
+     "field": "Analysis",
+     "from": "Done",
+     "to": "(empty)"
     }
    ],
    "createdAt": "2026-11-13T09:00:00+05:30",
-   "updatedAt": "2026-12-10T07:38:46.049Z",
+   "updatedAt": "2026-12-10T07:38:53.909Z",
    "updatedBy": "Pradeep Kumar",
    "cf_matrix_quadrant": "Ship now",
    "cf_segment": "Mobile"
