@@ -2189,7 +2189,7 @@
    "design": "In Progress",
    "html": null,
    "server": "In Progress",
-   "client": "Not Started",
+   "client": "In Progress",
    "testing": null,
    "mobile": null,
    "attachments": [],
@@ -2320,10 +2320,18 @@
      "field": "Server",
      "from": "Done",
      "to": "In Progress"
+    },
+    {
+     "at": "2026-12-10T07:40:02.548Z",
+     "by": "Pradeep Kumar",
+     "action": "edit",
+     "field": "Client",
+     "from": "Not Started",
+     "to": "In Progress"
     }
    ],
    "createdAt": "2026-11-13T09:00:00+05:30",
-   "updatedAt": "2026-12-01T10:19:21.436Z",
+   "updatedAt": "2026-12-10T07:40:02.548Z",
    "updatedBy": "Pradeep Kumar",
    "cf_matrix_quadrant": "Ship now",
    "cf_segment": "Capture and views"
