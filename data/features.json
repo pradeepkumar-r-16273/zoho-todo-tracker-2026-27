@@ -5526,8 +5526,8 @@
    "analysis": "Done",
    "design": "Done",
    "html": null,
-   "server": "In Progress",
-   "client": null,
+   "server": "Done",
+   "client": "Done",
    "testing": null,
    "mobile": "In Progress",
    "attachments": [],
@@ -5594,10 +5594,26 @@
      "field": "Server",
      "from": "(empty)",
      "to": "In Progress"
+    },
+    {
+     "at": "2026-12-10T07:38:44.133Z",
+     "by": "Pradeep Kumar",
+     "action": "edit",
+     "field": "Server",
+     "from": "In Progress",
+     "to": "Done"
+    },
+    {
+     "at": "2026-12-10T07:38:46.049Z",
+     "by": "Pradeep Kumar",
+     "action": "edit",
+     "field": "Client",
+     "from": "(empty)",
+     "to": "Done"
     }
    ],
    "createdAt": "2026-11-13T09:00:00+05:30",
-   "updatedAt": "2026-12-10T07:38:41.683Z",
+   "updatedAt": "2026-12-10T07:38:46.049Z",
    "updatedBy": "Pradeep Kumar",
    "cf_matrix_quadrant": "Ship now",
    "cf_segment": "Mobile"
