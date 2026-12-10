@@ -3063,7 +3063,7 @@
    "name": "Group Tags",
    "module": "Task Core",
    "phase": "Working on",
-   "status": "Testing",
+   "status": "Released",
    "priority": "P2 - Medium",
    "source": "Customer Requirement",
    "pm": [
@@ -3155,10 +3155,18 @@
      "field": "Released To (DC)",
      "from": "(empty)",
      "to": "All DC"
+    },
+    {
+     "at": "2026-12-10T09:36:46.855Z",
+     "by": "Pradeep Kumar",
+     "action": "edit",
+     "field": "Status",
+     "from": "Testing",
+     "to": "Released"
     }
    ],
    "createdAt": "2026-11-13T09:00:00+05:30",
-   "updatedAt": "2026-12-10T06:32:25.077Z",
+   "updatedAt": "2026-12-10T09:36:46.855Z",
    "updatedBy": "Pradeep Kumar",
    "cf_matrix_quadrant": "Ship now",
    "cf_segment": "Capture and views"
