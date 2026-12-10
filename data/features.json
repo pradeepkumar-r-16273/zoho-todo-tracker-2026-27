@@ -5675,7 +5675,7 @@
    "analysis": "N/A",
    "design": "N/A",
    "html": null,
-   "server": null,
+   "server": "N/A",
    "client": "Done",
    "testing": "Done",
    "mobile": null,
@@ -5759,10 +5759,18 @@
      "field": "Design",
      "from": "(empty)",
      "to": "N/A"
+    },
+    {
+     "at": "2026-12-10T07:39:10.047Z",
+     "by": "Pradeep Kumar",
+     "action": "edit",
+     "field": "Server",
+     "from": "(empty)",
+     "to": "N/A"
     }
    ],
    "createdAt": "2026-11-13T09:00:00+05:30",
-   "updatedAt": "2026-12-10T07:39:07.782Z",
+   "updatedAt": "2026-12-10T07:39:10.047Z",
    "updatedBy": "Pradeep Kumar",
    "cf_matrix_quadrant": "Fill-ins",
    "cf_segment": "Capture and views"
