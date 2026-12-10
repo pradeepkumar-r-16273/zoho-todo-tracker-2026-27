@@ -5526,7 +5526,7 @@
    "analysis": "Done",
    "design": "Done",
    "html": null,
-   "server": null,
+   "server": "In Progress",
    "client": null,
    "testing": null,
    "mobile": "In Progress",
@@ -5586,10 +5586,18 @@
      "field": "Design",
      "from": "(empty)",
      "to": "Done"
+    },
+    {
+     "at": "2026-12-10T07:38:41.683Z",
+     "by": "Pradeep Kumar",
+     "action": "edit",
+     "field": "Server",
+     "from": "(empty)",
+     "to": "In Progress"
     }
    ],
    "createdAt": "2026-11-13T09:00:00+05:30",
-   "updatedAt": "2026-12-10T07:38:38.600Z",
+   "updatedAt": "2026-12-10T07:38:41.683Z",
    "updatedBy": "Pradeep Kumar",
    "cf_matrix_quadrant": "Ship now",
    "cf_segment": "Mobile"
