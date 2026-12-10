@@ -843,7 +843,8 @@
     "AU",
     "JP",
     "SA",
-    "CA"
+    "CA",
+    "All DC"
    ],
    "startDate": null,
    "targetDate": null,
@@ -881,10 +882,18 @@
      "field": "Segment",
      "from": "(empty)",
      "to": "AI reporting"
+    },
+    {
+     "at": "2026-12-10T09:21:20.912Z",
+     "by": "Pradeep Kumar",
+     "action": "edit",
+     "field": "Released To (DC)",
+     "from": "IN, US, EU, AU, JP, SA, CA",
+     "to": "IN, US, EU, AU, JP, SA, CA, All DC"
     }
    ],
    "createdAt": "2026-11-13T09:00:00+05:30",
-   "updatedAt": "2026-11-24T11:48:26.435Z",
+   "updatedAt": "2026-12-10T09:21:20.912Z",
    "updatedBy": "Pradeep Kumar",
    "cf_segment": "AI reporting"
   },
